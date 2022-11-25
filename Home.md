@@ -17,6 +17,12 @@ APIs created using this product:
 4. Have an unlimited number of functionalities
 5. Support all major programming languages For example: Intercorp's Smart API Creator allows you to literally build your own functionality in just a few minutes as opposed to days or even weeks.
 
+# Value Proposition
+
+Our Smart API Developer allows you to rapidly build and deploy your APIs using our RESTful web service interface.
+
+And finally, the Smart API Creator helps you develop the client side of the API using our JavaScript SDKs for AngularJS and Node.js. InterCorp Smart API Creator, Builder and developer technology system: InterCorp is a unique cloud based platform that enables Web developers to manage all aspects of their software creation and development projects seamlessly. The one stop shop features include GIT code repository, project management, code review, testing, deployment, Facebook platform and mobile app integration.
+
 
 # Site
 

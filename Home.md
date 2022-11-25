@@ -16,7 +16,7 @@ Smart API Creator, Builder and developer technology system.
 7. Create API Joins
 8. Create Test suite as a service
 
-# Intehgrate 
+# Integrate 
 
 Integrate your Project to API Provider we have more than 80 Company partner. 
 

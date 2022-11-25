@@ -41,3 +41,26 @@ Transformasi your API with :
 3. COBOL2API
 4. Data Transformation
 
+# Test
+
+Test your API
+
+1. API Tester
+2. Test Suite Results
+3. APIQL Engine
+4. DATAQL Engine
+5. API Collection
+
+# Manage 
+
+Manage your API Console
+
+# Tools
+
+1. Email Template Builder
+2. Schedule
+3. Triger
+4. Data Catalog
+5. File Manager
+
+

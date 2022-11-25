@@ -5,6 +5,19 @@ Smart API Creator, Builder and developer technology system.
 
 [Video Presentation](https://youtu.be/2MTTtMl8aFU)
 
+# Description
+
+Intercorp's smart API Creator, Builder and developer technology system is designed to make the process of development easier, faster and overall more cost effective. This system enables developers to create new applications in less than 60 seconds using a step-by-step interactive wizard.
+
+APIs created using this product:
+
+1. Are easy to use
+2. Have a simple administration panel
+3. Are fully documented
+4. Have an unlimited number of functionalities
+5. Support all major programming languages For example: Intercorp's Smart API Creator allows you to literally build your own functionality in just a few minutes as opposed to days or even weeks.
+
+
 # Site
 
 Please go to our site and sign up. 
